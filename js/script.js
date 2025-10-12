@@ -1,122 +1,64 @@
 const questions = [
-  {
-    text: "Q: যদি আমাদের দেয়ালে সকেট বসাতে হয়, তাহলে দেয়ালের কোণ থেকে কন্ডুইট পাস বসাতে হবে, তার জন্য আমরা কী ব্যবহার করব? ?",
-    answers: ["A)  ৪৫ ডিগ্রি কনুই ", "B) বাজারে পাওয়া ৯০ ডিগ্রি নমনীয় কনুই ব্যবহার করুন ", "C) লটিউব বেন্ডার দিয়ে এটি বাঁকুন", "D) কোনটিই নয় ।"],
-    correct: 0
-  },
-  {
-    text: "Q: নীচের সরঞ্জামগুলি সংরক্ষণ করার সঠিক উপায় কী ?",
-    answers: ["<img src=' img/01.jpeg'/>", "<img src=' img/02.jpeg'/>", "<img src=' img/03.jpeg'/>", "<img src=' img/04.jpeg'/>"],
-    correct: 1
-  },
-  {
-    text: "Q:  নিচের ছবিগুলো থেকে নমনীয় ধরণের কন্ডুইট বা পাইপ সনাক্ত করুন।",
-    answers: ["<img src=' img/05.jpeg'/>", "<img src=' img/06.jpeg'/>", "<img src=' img/07.jpeg'/>", "<img src=' img/08.jpeg'/>"],
-    correct: 2
-  },
-  {
-    text: "Q: তারের রঙ কোডের ব্যবহার কেন ?",
-    answers: ["A) সাজানোর জন্য  ", "B) সঠিক সংযোগ নিশ্চিত করতে  ", " C) রোধ কমাতে", "D) ওজন কমাতে  "],
-    correct: 3
-  },
-  {
-    text: "Q:  উচ্চ ভোল্টেজের জন্য তারে কোন ধরণের লগ ব্যবহার করা হবে ?",
-    answers: ["A) আই  টাইপ লগ ", "B) মহিলা থার্মাল লগ ", "C) স্ক্রু দিয়ে লাগানো ", "D) রিং টাইপ লগ "],
-    correct: 4
-  },
-  {
-    text: "Q: নিচের ছবির সিঙ্গেল পোল ব্রেকার প্রতীক টি শনাক্ত করুন ?",
-    answers: ["<img src=' img/18.jpeg'/>", "<img src=' img/20.jpeg'/>", "<img src=' img/17.jpeg'/>", "<img src=' img/19.jpeg'/>"],
-    correct: 5
-  },
-  {
-    text: "Q: ব্যক্তিগত সুরক্ষা সরঞ্জাম (PPE) ছাড়া কি কাজ করা যাবে ?",
-    answers: [" হ্যাঁ", "না" ],
-    correct: 6
-  },
-  {
-    text: "Q: এই তারটি শেষ করার জন্য কোন ধরণের লগ ব্যবহার করা হয় ?",
-    answers: ["<img src=' img/23.jpeg'/>", "<img src=' img/21.jpeg'/>", "<img src=' img/22.jpeg'/>", "<img src=' img/21.jpeg'/>"],
-    correct: 7
-  },
-  {
-    text: "Q:  নিচের ছবিগুলো থেকে থ্রি ফেজের জন্য ব্যবহৃত ইন্ডাস্ট্রিয়াল সকেট শনাক্ত করো ?",
-    answers: ["<img src=' img/43.jpeg'/>", "<img src=' img/44.jpeg'/>", "<img src=' img/42.jpeg'/>", "<img src=' img/45.jpeg'/>"],
-    correct: 8
-  },
-  {
-    text: "Q: মেঝের উপরে ঘরে স্থাপিত সুইচের উচ্চতা কত?",
-    answers: ["A) 30 ইঞ্চি ", "B) 40 ইঞ্চি ", "C) 48 ইঞ্চি ", "D) 60 ইঞ্চি "],
-    correct: 9
-  },
-  {
-    text: "Q: ফিউজে আগুন লাগে কেন ?",
-    answers: ["A) অভ্যন্তরীণ ফিউজ তার পুরু ", "B) এর পুরুত্ব আগত তারের চেয়ে কম ", "C) ফিউজ তার খারাপ পরিবাহী ", "D)  উপরের সবকটি"],
-    correct: 10
-  },
-  {
-    text: "Q: কেন আমরা পাওয়ার কেবলগুলিতে ধারাবাহিকতা পরীক্ষার পরিবর্তে মেগার ব্যবহার করি ?",
-    answers: ["A) এটি উচ্চ ভোল্টেজ উৎপন্নকারী উচ্চ পরিসরের প্রতিরোধ ক্ষমতার মিটার ", "B) ব্যবহার করা সহজ ", "C) তারের পাওয়ার রিডিং পরিমাপ করা ", "D)  উপরের সবকটি"],
-    correct: 11
-  },
-  {
-    text: "Q: কারেন্ট মাপার যন্ত্রের নাম কী ?",
-    answers: ["<img src=' img/26.jpeg'/>", "<img src=' img/27.jpeg'/>", "<img src=' img/28.jpeg'/>", "<img src=' img/29.jpeg'/>"],
-    correct: 12
-  },
-  {
-    text: "Q: নিচের কোনটি ভাল কন্ডাক্টর ?",
-    answers: ["A) কাঠ ", "B) কপার", "C) কাচ", "D) রাবার "],
-    correct: 13
-  },
-  {
-    text: "Q: '  নিচের ছবিগুলো থেকে সিঙ্গেল ফেজের জন্য ব্যবহৃত ইন্ডাস্ট্রিয়াল সকেট শনাক্ত করুন ? ",
-    answers: ["<img src=' img/43.jpeg'/>", "<img src=' img/44.jpeg'/>", "<img src=' img/42.jpeg'/>", "<img src=' img/45.jpeg'/>"],
-    correct: 14
-  },
+  { text: "Q: সরঞ্জাম বা অবকাঠামো চলমান উন্নতি ইঞ্জিনিয়ারিং নিয়ন্ত্রণ ব্যবহার অংশ যা ট্রান্সমিশন লাইন ঝুঁকি কমাতে সহায়ক।", answers: ["A) সত্য", "B) মিথ্যা"] },
+
+  { text: "Q: নিচের প্রদর্শিতা চিত্রটি কি উপস্থাপনা করেছে?" ,image: " img/img 2.jpg", answers: ["A) স্ক্রু ড্রাইভার", "B) ওয়্যার স্টিপার", "C) ইনসুলেশন পরীক্ষক", "D) কাটিং প্লায়ার্স"] },
+
+  { text: "Q: একটি বিতরণ সাবস্টেশনে, পোলের সঠিকভাবে সামঞ্জস্য না করার পরিণতি কী?", answers: ["A) বৈদ্যুতিক বিপদ", "B) পরিষেবাতে বিঘ্ন", "C) ইনস্টলেশন প্রক্রিয়া হ্রাস", "D) উপরের সবগুলো"] },
+
+  { text: "Q: তারা টানার সময় তারের ক্ষতির ঝুঁকি কীভাবে কমানো যেতে পারে?", answers: ["A) কনডুইটের বাঁক সংখ্যা কমিয়ে", "B) সর্বনিম্ন টানার শক্তি ব্যবহার করে", "C) উচ্চ গেজের টানায় দড়ি ব্যবহার করে", "D) মধ্যবর্তী টানার স্টেশন ব্যবহার করে"] },
+
+  { text: "Q: যখন পাথরে এলাকায় বৈদ্যুতিক লাইন বিছানা হয় কেন ছেনি পাথরের মত কঠিন উপকরণের মধ্য দিয়ে কাটার জন্য সবচেয়ে ভালো কাজ করে?", answers: ["A) কেপ ছেনি", "B) কাঠের ছেনি", "C) মেশনারি ছেনি", "D) ইটের ছেনি"] },
+
+  { text: "Q: নিচে প্রদর্শিত চিত্রটি কী উপস্থাপন করে?", image: " img/img 1.jpg", answers: ["A) অ-স্থির কর্ম এলাকা", "B) বৈদ্যুতিক স্থল", "C) নিরাপত্তা স্থল", "D) বৈদ্যুতিক আউটলেট"] },
+
+  { text: "Q: কেন বিদ্যুৎ লাইন স্থাপন বা ইনস্টল করার সময় সতর্কীকরণ সাইন বোর্ড স্থাপন করা গুরুত্বপূর্ণ?", answers: ["A) নিকটবর্তী আকর্ষণীয় স্থানগুলির বিবরণ প্রদান করা", "B) কাজের সাইটটি চাক্ষুষভাবে উন্নত করা", "C) অপ্রযুক্তিগত পথচারীদের সতর্ক করা গুরুত্বপূর্ণ নিরাপত্তা তথ্য এবং সতর্কতা জানানো", "D) নেভিগেশনের জন্য ল্যান্ডমার্ক হিসাবে কাজ করা"] },
+
+  { text: "Q: নিম্নলিখিত ইনসুলেটরগুলির মধ্যে কোনটিতে, সম্পূর্ণ স্ট্রিং প্রতিস্থাপন না করেই ইনসুলেটর স্ট্রিংয়ের ডিঙ্কগুলি প্রতিস্থাপন করা সহজ?", answers: ["A) শেকল টাইপ", "B) সাসপেনশন টাইপ", "C) পিন টাইপ", "D) স্ট্রেন টাইপ"] },
+
+  { text: "Q: নিম্নলিখিত কোনটি স্লিপ ট্রিপ এবং পতন ঝুঁকি প্রতিরোধ পদ্ধতি নয়?", answers: ["A) ছেঁড়া কার্পেট বা আলগা টাইলস", "B) স্লিপ-প্রতিরোধী বুট", "C) সতর্কীকরণ চিহ্ন", "D) অ্যান্টি-কিউ এবং অ্যান্টি স্লিপ মেঝে"] },
+
+  { text: "Q: ইন্টারান্টার (GFCI) কাজের স্থানে বৈদ্যুতিক বিপদ থেকে সুরক্ষা হিসেবে কীভাবে কাজ করে?", answers: ["A) গ্রাউন্ড ফন্টের ক্ষেত্রে বৈদ্যুতিক শক্তি বন্ধ করে", "B) ১/৪০ সেকেন্ডের মধ্যে কার্যকর হয়", "C) যন্ত্রপাতিতে যাওয়া এবং ফেরত আসা বর্তমানের পরিমাণ তুলন করে", "D) উপরের সবগুলো"] },
+
+  { text: "Q: লোডবিহীন অবস্থায় একটি ট্রান্সমিশন লাইনে কী সম্ভাব্য পরিণতি বা সমস্যা দেখা দিতে পারে?", answers: ["A) গ্রাহক প্রান্তের ভোল্টেজ অপরিবর্তিত থাকবে", "B) প্রেরণ প্রান্তের ভোল্টেজ নেতিবাচক হয়ে যাবে", "C) প্রেরণ প্রান্তের ভোল্টেজ গ্রাহক প্রান্তের ভোল্টেজের চেয়ে কম হবে", "D) প্রেরণ এবং গ্রাহক প্রান্তের ভোল্টেজ সমান হবে"] },
+
+  { text: "Q: সার্কিটে এসি এবং ডিসি কারেন্ট পরিমাপের জন্য উপযুক্ত যন্ত্রটি কী?", answers: ["A) ভোল্টমিটার", "B) মাল্টিমিটার", "C) রেজিস্টার", "D) উপরের কোনোটাই নয়"] },
+
+  { text: "Q: একটি অভ্যন্তরীণ ব্যাটারি বৈদ্যুতিক মিটারকে বিদ্যুৎ ছাড়াই চলমান এবং পরিচালনা করতে দেয়।", answers: ["A) সত্য", "B) মিথ্যা"] },
+
+  { text: "Q: ট্রান্সমিশন লাইনে নিরাপত্তা নিশ্চিত করতে গ্রাউন্ডিং বা আর্থিংয়ের ব্যবহার করা হয়।", answers: ["A) সত্য", "B) মিথ্যা"] },
+
+  { text: "Q: একটি বিতরণ সাবস্টেশনে পোলের সঠিকভাবে সামঞ্জস্য না করার পরিণতি কী?", answers: ["A) বৈদ্যুতিক বিপদ", "B) পরিষেবাতে বিঘ্ন", "C) ইনস্টলেশন প্রক্রিয়া হ্রাস", "D) উপরের সবগুলো"] }
 ];
 
 let currentQuestion = 0;
 const answersStorage = Array(questions.length).fill(null);
-
 const questionText = document.getElementById('questionText');
+const questionImage = document.getElementById('questionImage');
 const answerBox = document.getElementById('answerBox');
 const progressBar = document.getElementById('progressBar');
-const timerDisplay = document.getElementById('timer');
 const questionNav = document.getElementById('questionNav');
 
 function renderQuestion(index) {
   const q = questions[index];
-  questionText.innerHTML = q.text;
+  questionText.textContent = q.text;
+  questionImage.style.display = q.image ? 'block' : 'none';
+  questionImage.src = q.image || '';
   answerBox.innerHTML = '';
+
   q.answers.forEach((ans, i) => {
     const div = document.createElement('div');
     div.className = 'option';
-    div.innerHTML = ans;
-    if (answersStorage[index] === i) {
-      div.classList.add('selected');
-    }
+    if (answersStorage[index] === i) div.classList.add('selected');
     div.onclick = () => {
       answersStorage[index] = i;
-      updateSidebar(index);
+      updateNavStatus();
       renderQuestion(index);
     };
+    div.textContent = ans;
     answerBox.appendChild(div);
   });
-  progressBar.style.width = ((index + 1) / questions.length * 100) + '%';
-  updateSidebar(index, true);
-}
 
-function updateSidebar(activeIndex, markActive = false) {
-  Array.from(questionNav.children).forEach((btn, i) => {
-    btn.classList.remove('active', 'answered');
-    if (answersStorage[i] !== null) {
-      btn.classList.add('answered');
-    }
-    if (markActive && i === activeIndex) {
-      btn.classList.add('active');
-    }
-  });
+  progressBar.style.width = ((index + 1) / questions.length * 100) + '%';
 }
 
 function nextQuestion() {
@@ -133,21 +75,27 @@ function prevQuestion() {
   }
 }
 
-document.getElementById('nextButton').onclick = nextQuestion;
-document.getElementById('backButton').onclick = prevQuestion;
+function updateNavStatus() {
+  [...questionNav.children].forEach((btn, idx) => {
+    btn.classList.remove('active', 'answered');
+    if (idx === currentQuestion) btn.classList.add('active');
+    if (answersStorage[idx] !== null) btn.classList.add('answered');
+  });
+}
 
-for (let i = 0; i < questions.length; i++) {
+questions.forEach((_, i) => {
   const btn = document.createElement('button');
   btn.textContent = (i + 1).toString().padStart(2, '0');
   btn.onclick = () => {
     currentQuestion = i;
     renderQuestion(i);
+    updateNavStatus();
   };
   questionNav.appendChild(btn);
-}
+});
 
-// Timer
 let totalTime = 600;
+const timerDisplay = document.getElementById('timer');
 function startTimer() {
   const interval = setInterval(() => {
     if (totalTime <= 0) {
@@ -163,4 +111,5 @@ function startTimer() {
 }
 
 renderQuestion(currentQuestion);
+updateNavStatus();
 startTimer();

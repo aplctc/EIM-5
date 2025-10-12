@@ -48,8 +48,8 @@ header {
   cursor: pointer;
 }
 .sidebar button.answered {
-  background-color: black;
-  color: white;
+  background: #000 !important;
+  color: #fff;
 }
 .sidebar button.active {
   border: 2px solid #000;
@@ -62,27 +62,34 @@ header {
   font-size: 18px;
   margin-bottom: 20px;
 }
+.question-image {
+  max-width: 100%;
+  margin-bottom: 10px;
+}
 .answer {
   display: flex;
   flex-direction: column;
 }
-.answer .option {
+.option {
   margin-bottom: 10px;
   padding: 10px;
-  border: 2px solid black;
+  font-size: 16px;
+  border: 2px solid #000;
   cursor: pointer;
+  border-radius: 5px;
 }
-.answer .selected {
-  border-color: yellow;
+.option.selected {
+  border: 2px solid #FFD700;
+  background-color: #fffce0;
 }
 .footer {
   display: flex;
   justify-content: flex-end;
+  gap: 10px;
   padding: 10px 20px;
   background-color: #2c3e50;
 }
 .footer button {
-  margin-left: 10px;
   background-color: #00d9ff;
   border: none;
   padding: 10px 20px;
@@ -92,5 +99,10 @@ header {
   cursor: pointer;
 }
 .timer {
+  margin-left: 20px;
   font-size: 18px;
+}
+img.option-img {
+  max-width: 100px;
+  height: auto;
 }
